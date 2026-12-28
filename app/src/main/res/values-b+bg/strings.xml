@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">pancaketimer</string>
+    <string name="name">Name</string>
+
+    <!-- Main Screen -->
+    <string name="count">Брой</string>
+
+    <string name="start">Започни</string>
+    <string name="pause">Пауза</string>
+    <string name="stop">Спри</string>
+    <string name="resume">Продължи</string>
+
+    <string name="flip_main">Обърни!</string>
+    <string name="done">Готово!</string>
+    <string name="empty"></string>
+
+    <string name="mode_pancake">Режим: Американска палачинка</string>
+    <string name="mode_crepe">Режим: Палачинка</string>
+    <string name="mode_custom">Режим: Избран</string>
+
+    <!-- Settings Screen -->
+    <string name="action_settings">Настройки</string>
+    <string name="custom">Други (в секунди)</string>
+    <string name="flip">Обръщане</string>
+    <string name="save">Запази</string>
+    <string name="enter_custom_message">Въведете стойности за\nСтрана 1, Обръщане и Страна 2.</string>
+
+    <!-- Common -->
+    <string name="pancake">Американска палачинка</string>
+    <string name="crepe">Палачинка</string>
+    <string name="side_1">Страна 1</string>
+    <string name="side_2">Страна 2</string>
+</resources>

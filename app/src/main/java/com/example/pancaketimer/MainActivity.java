@@ -61,12 +61,12 @@ public class MainActivity extends AppCompatActivity {
 
     void update_pancake() {
         final TextView textView_side = findViewById(R.id.textView_pancakecount);
-        textView_side.setText("Pancake " + pancakeCount);
+        textView_side.setText(getText(R.string.count) + " " + pancakeCount);
     }
 
-    void update_side(CharSequence text) {
+    void update_side(int text_resource) {
         final TextView textView_side = findViewById(R.id.textView_side);
-        textView_side.setText(text);
+        textView_side.setText(text_resource);
     }
 
     void setButtonVisibility(Boolean toStart) {
@@ -90,11 +90,11 @@ public class MainActivity extends AppCompatActivity {
         final Button button_Pause = findViewById(R.id.button_Pause);
         if(toPause) {
             // To Pause
-            button_Pause.setText("PAUSE");
+            button_Pause.setText(R.string.pause);
             button_Pause.setTextColor(ContextCompat.getColor(this, R.color.colorTextPrimary));
         } else {
             // To Resume
-            button_Pause.setText("RESUME");
+            button_Pause.setText(R.string.resume);
             button_Pause.setTextColor(ContextCompat.getColor(this, R.color.colorTextAccent));
         }
     }
@@ -108,13 +108,13 @@ public class MainActivity extends AppCompatActivity {
         int mode = PrefUtil.getMode(this);
         switch(mode) {
             case PrefUtil.MODE_PANCAKE:
-                textView_mode.setText("Mode: Pancake");
+                textView_mode.setText(R.string.mode_pancake);
                 break;
             case PrefUtil.MODE_CREPE:
-                textView_mode.setText("Mode: Crepe");
+                textView_mode.setText(R.string.mode_crepe);
                 break;
             case PrefUtil.MODE_CUSTOM:
-                textView_mode.setText("Mode: Custom");
+                textView_mode.setText(R.string.mode_custom);
                 break;
         }
 
@@ -126,24 +126,24 @@ public class MainActivity extends AppCompatActivity {
         isTimerRunning = true;
 
         long total_ms = 0;
-        CharSequence endText = "Flip!";
+        CharSequence endText = getText(R.string.flip_main);
         Boolean isFlip = false;
 
         switch(counterId){
             case 0: // side 1
-                update_side("Side 1");
+                update_side(R.string.side_1);
                 update_pancake();
                 total_ms = time_side1;
                 break;
             case 1: // flip time
-                update_side("");
+                update_side(R.string.empty);
                 total_ms = time_flip;
                 isFlip = true;
                 break;
             case 2: // side 2
-                update_side("Side 2");
+                update_side(R.string.side_2);
                 total_ms = time_side2;
-                endText = "Done!";
+                endText = getText(R.string.done);
                 break;
             default: // after all are done
                 setButtonVisibility(true);
@@ -210,7 +210,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 setButtonVisibility(true);
                 pancakeTimer.cancel();
-                update_side("");
+                update_side(R.string.empty);
                 write_progress(0, "");
                 isTimerRunning = false;
                 isTimerPaused = false;

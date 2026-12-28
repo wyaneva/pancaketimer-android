@@ -25,7 +25,7 @@
                 android:id="@+id/radioButton_pancakemode"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Pancake" />
+                android:text="@string/pancake" />
 
             <TextView
                 android:id="@+id/textView_pancakeDefaults"
@@ -33,7 +33,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="32dp"
                 android:layout_weight="1"
-                android:text="Side 1 (secs)" />
+                android:text="@string/side_1" />
         </TableRow>
 
         <TableRow>
@@ -41,7 +41,7 @@
                 android:id="@+id/radioButton_crepemode"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Crepe" />
+                android:text="@string/crepe" />
 
             <TextView
                 android:id="@+id/textView_crepeDefaults"
@@ -49,7 +49,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="32dp"
                 android:layout_weight="1"
-                android:text="Side 1 (secs)" />
+                android:text="@string/side_1" />
         </TableRow>
 
         <TableRow>
@@ -57,7 +57,7 @@
                 android:id="@+id/radioButton_custommode"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Custom" />
+                android:text="@string/custom" />
         </TableRow>
 
         <TableRow>
@@ -67,7 +67,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="32dp"
                 android:layout_weight="1"
-                android:text="Side 1 (secs)" />
+                android:text="@string/side_1" />
 
             <EditText
                 android:id="@+id/editText_Side1"
@@ -84,7 +84,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="32dp"
                 android:layout_weight="1"
-                android:text="Flip (secs)" />
+                android:text="@string/flip" />
 
             <EditText
                 android:id="@+id/editText_Flip"
@@ -101,7 +101,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginLeft="32dp"
-                android:text="Side 2 (secs)" />
+                android:text="@string/side_2" />
 
             <EditText
                 android:id="@+id/editText_Side2"
@@ -120,7 +120,7 @@
         android:layout_gravity="bottom|end"
         android:background="@color/colorPrimary"
         android:textColor="@android:color/white"
-        android:text="Save"
+        android:text="@string/save"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/radioGroup_settings"

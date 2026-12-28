@@ -51,7 +51,7 @@ public class SettingsActivity extends AppCompatActivity {
 
         setContentView(R.layout.activity_settings);
         getSupportActionBar().setIcon(R.drawable.ic_settings);
-        getSupportActionBar().setTitle("Settings");
+        getSupportActionBar().setTitle(R.string.action_settings);
 
         final RadioGroupTable radioGroupSettings = findViewById(R.id.radioGroup_settings);
         final RadioButton radioButtonPancake = findViewById(R.id.radioButton_pancakemode);
@@ -130,7 +130,7 @@ public class SettingsActivity extends AppCompatActivity {
                     String flip_str = editTextFlip.getText().toString();
                     String side2_str = editTextSide2.getText().toString();
                     if(side1_str.isEmpty() || flip_str.isEmpty() || side2_str.isEmpty()) {
-                        CharSequence text = "Please, enter custom times \nfor Side 1, Flip and Side 2.";
+                        int text = R.string.enter_custom_message;
                         int duration = Toast.LENGTH_SHORT;
                         Toast toast = Toast.makeText(SettingsActivity.this, text, duration);
                         toast.show();
