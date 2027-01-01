@@ -229,14 +229,14 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        switch (item.getItemId()) {
-            case R.id.action_settings:
+        //switch (item.getItemId()) {
+        //    case R.id.action_settings:
                 Intent settingsIntent = new Intent(MainActivity.this, SettingsActivity.class);
                 startActivityForResult(settingsIntent, LAUNCH_SETTINGS);
                 return true;
-            default:
-                return super.onOptionsItemSelected(item);
-        }
+        //    default:
+        //        return super.onOptionsItemSelected(item);
+        //}
     }
 
     @Override
